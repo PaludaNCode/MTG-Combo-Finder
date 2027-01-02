@@ -1,0 +1,1 @@
+{"id":"2428-4322","easyPrerequisites":"Your life total is at least 8.","description":"Activate Griselbrand by paying 7 life, causing you to draw seven cards.\nHorizon Chimera triggers seven times, causing you to gain 7 life.\nRepeat.","uses":[{"name":"Horizon Chimera","zoneLocations":["B"]},{"name":"Griselbrand","zoneLocations":["B"]}]}
